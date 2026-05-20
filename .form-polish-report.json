@@ -1,0 +1,10 @@
+{
+  "entities": {
+    "AnmeldungZurFeier": {
+      "placeholders_set": 9,
+      "defaults_keys": ["teilnahme", "anzahl_begleitpersonen"],
+      "computed_keys": [],
+      "reason": "Reine Anmeldungs-/Registrierungsform für Feier. Keine Datumspaare, keine applookup-Ketten, keine Produkt-Berechnung. Teilnahme wird vorbelegt (nimmt teil), Begleitpersonen auf 0 gesetzt. Keine computed-Formeln sinnvoll."
+    }
+  }
+}

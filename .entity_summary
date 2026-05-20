@@ -1,0 +1,1 @@
+- Anmeldung zur Feier (anmeldung_zur_feier): vorname[string/text], nachname[string/text], email[string/email], telefon[string/tel], teilnahme[lookup/radio], anzahl_begleitpersonen[number], ernaehrung[multiplelookup/checkbox], allergien[string/textarea], hinweise[string/textarea]

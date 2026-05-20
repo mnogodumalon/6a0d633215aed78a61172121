@@ -1,0 +1,13 @@
+{
+  "AnmeldungZurFeierDialog.tsx": {
+    "vorname": "z. B. Anna",
+    "nachname": "z. B. Müller",
+    "email": "z. B. anna@example.com",
+    "telefon": "z. B. +49 123 456789",
+    "teilnahme": "Wähle Deine Teilnahme",
+    "anzahl_begleitpersonen": "z. B. 2",
+    "ernaehrung": "z. B. Vegetarisch, Glutenfrei",
+    "allergien": "Nüsse, Meeresfrüchte, Kontaktallergien...",
+    "hinweise": "Besondere Wünsche, Sitzplatzwünsche, Anreise..."
+  }
+}

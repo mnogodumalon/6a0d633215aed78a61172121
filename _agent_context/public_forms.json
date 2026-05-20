@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "anmeldung_zur_feier",
+      "app_id": "6a0d63246b87a127aed77889",
+      "path": "/rest/apps/6a0d63246b87a127aed77889/records",
+      "allowed_fields": [
+        "vorname",
+        "nachname",
+        "email",
+        "telefon",
+        "teilnahme",
+        "anzahl_begleitpersonen",
+        "ernaehrung",
+        "allergien",
+        "hinweise"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Anmeldung zur Feier — Formular"
+    }
+  ]
+}
